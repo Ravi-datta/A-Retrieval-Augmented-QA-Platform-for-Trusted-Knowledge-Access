@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What is AskAnything?",
+    "answers": [
+      "AskAnything is a retrieval-augmented question answering system that combines semantic search with extractive and generative AI",
+      "A powerful retrieval-augmented question answering system",
+      "A QA system that provides accurate, source-cited answers from document corpora"
+    ],
+    "category": "system_overview"
+  },
+  {
+    "question": "What document formats does AskAnything support?",
+    "answers": [
+      "Markdown, HTML, and PDF documents",
+      "Multi-format support including Markdown, HTML, and PDF",
+      "Handles Markdown, HTML, and PDF documents seamlessly"
+    ],
+    "category": "document_processing"
+  },
+  {
+    "question": "How does the system chunk documents?",
+    "answers": [
+      "Splits documents into 512-token passages with overlap for context preservation",
+      "Intelligent chunking with 512-token passages and overlap",
+      "512-token chunks with overlap for context preservation"
+    ],
+    "category": "chunking"
+  },
+  {
+    "question": "What embedding model does the system use?",
+    "answers": [
+      "Sentence-BERT embeddings",
+      "Uses state-of-the-art sentence transformers",
+      "Sentence-BERT for semantic understanding"
+    ],
+    "category": "embeddings"
+  },
+  {
+    "question": "What vector store is used for similarity search?",
+    "answers": [
+      "FAISS vector store",
+      "FAISS for high-performance similarity search",
+      "FAISS with GPU acceleration support"
+    ],
+    "category": "vector_store"
+  },
+  {
+    "question": "What types of question answering does the system support?",
+    "answers": [
+      "Extractive QA and generative QA",
+      "Extractive and generative question answering",
+      "RoBERTa-based extractive QA and T5/BART generative QA"
+    ],
+    "category": "qa_types"
+  },
+  {
+    "question": "How does the system handle source citations?",
+    "answers": [
+      "Always provides source passages for verification and transparency",
+      "Source citation for verification and transparency",
+      "Provides source passages for verification"
+    ],
+    "category": "citations"
+  },
+  {
+    "question": "What is the three-stage pipeline?",
+    "answers": [
+      "Document ingestion, retrieval, and answer generation",
+      "1. Document ingestion 2. Retrieval 3. Answer generation",
+      "Document ingestion and indexing, semantic retrieval, answer generation"
+    ],
+    "category": "architecture"
+  },
+  {
+    "question": "What are the performance benchmarks?",
+    "answers": [
+      "Retrieval speed ~50ms for 100k documents, QA speed ~120ms per question",
+      "~50ms retrieval for 100k documents, ~120ms QA per question",
+      "50ms retrieval speed, 120ms QA speed"
+    ],
+    "category": "performance"
+  },
+  {
+    "question": "What are the main limitations of the system?",
+    "answers": [
+      "Context window limitations, domain drift, hallucination, source quality dependence",
+      "Limited context window, domain drift, potential hallucination",
+      "Context window limits, domain drift, hallucination risks"
+    ],
+    "category": "limitations"
+  }
+]
